@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--
+    Web.sitemap
+    Used by SiteMapPath (breadcrumb) and Menu/TreeView controls
+-->
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0">
+	<siteMapNode url="~/Default.aspx" title="Home" description="Home Page">
+
+		<siteMapNode url="~/Pages/Students/StudentList.aspx"
+					 title="Students" description="Manage Students">
+			<siteMapNode url="~/Pages/Students/StudentForm.aspx"
+						 title="Add Student" description="Add a New Student" />
+			<siteMapNode url="~/Pages/Students/StudentDetails.aspx"
+						 title="Student Details" description="View Student Details" />
+		</siteMapNode>
+
+		<siteMapNode url="~/Pages/Courses/CourseList.aspx"
+					 title="Courses" description="Manage Courses">
+			<siteMapNode url="~/Pages/Courses/CourseForm.aspx"
+						 title="Add Course" description="Add a New Course" />
+		</siteMapNode>
+
+		<siteMapNode url="~/Pages/Reports/ReportView.aspx"
+					 title="Reports" description="View Reports" />
+
+	</siteMapNode>
+</siteMap>
